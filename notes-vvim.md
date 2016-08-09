@@ -10,10 +10,10 @@ volgende grote stap: maak een widget voor de verschillende aanvragen die binnenk
 
 ## ideeën voor widget "deelnemers"
 
+* voor "individu" of "organisatie" radiobuttons, zie: http://www.qtcentre.org/threads/21860-QRadioButton-and-QDataWidgetMapper http://stackoverflow.com/questions/31021852/connecting-radio-buttons-to-qsqltablemodel-via-qdatawidgetmapper-in-qt https://github.com/savolai/qt_qradiobutton_qdatawidgetmapper_example
 * nota's per deelnemer -> extra widget?
 * bereken lat en lng van elke deelnemer
-* maak extra tabel `t_categorie`, en een `t_deelnemer_aanbod` met kolommen deelnemer_id en categorie_id
-* 
+* maak extra tabel `t_categorie`, en een `t_deelnemer_aanbod` met kolommen deelnemer_id en categorie_id 
 
 on QComboBox:
  * https://forum.qt.io/topic/7089/qdatawidgetmapper-qsqlrelationaltablemodel-qcombobox/10
