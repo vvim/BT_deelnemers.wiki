@@ -15,7 +15,12 @@ volgende grote stap: maak een widget voor de verschillende aanvragen die binnenk
 * bereken lat en lng van elke deelnemer
 * maak extra tabel `t_categorie`, en een `t_deelnemer_aanbod` met kolommen deelnemer_id en categorie_id 
 
-on QComboBox:
+### QListView
+
+see https://github.com/vvim/BT_deelnemers/issues/1
+
+
+### on QComboBox:
  * https://forum.qt.io/topic/7089/qdatawidgetmapper-qsqlrelationaltablemodel-qcombobox/10
 
 !! `NULL.toInt() == 0` , dus testen op == 0 is onvoldoende!
