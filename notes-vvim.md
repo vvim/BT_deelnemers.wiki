@@ -17,7 +17,7 @@ volgende grote stap: maak een widget voor de verschillende aanvragen die binnenk
 
 ### QListView
 
-see https://github.com/vvim/BT_deelnemers/issues/1
+see https://github.com/vvim/BT_deelnemers/issues/1 and [[BTListView]]
 
 
 ### on QComboBox:
