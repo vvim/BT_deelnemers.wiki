@@ -19,3 +19,4 @@ We now have several options:
 ##Reading
 * http://stackoverflow.com/questions/25868651/qlistview-setcurrentindex-not-working
 * http://stackoverflow.com/questions/6249668/how-do-i-set-the-selected-item-in-a-qlistwidget
+* http://www.qtcentre.org/threads/47119-checkbox-on-QListView
