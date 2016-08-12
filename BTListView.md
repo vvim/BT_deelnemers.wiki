@@ -20,3 +20,10 @@ We now have several options:
 * http://stackoverflow.com/questions/25868651/qlistview-setcurrentindex-not-working
 * http://stackoverflow.com/questions/6249668/how-do-i-set-the-selected-item-in-a-qlistwidget
 * http://www.qtcentre.org/threads/47119-checkbox-on-QListView
+* http://stackoverflow.com/questions/31163516/qlistview-item-with-checkbox-selection-behavior
+* http://www.walletfox.com/course/qtcheckablelist.php (override model?)
+* https://forum.qt.io/topic/15106/qtableview-and-checkable-data/
+
+Base code for QSqlTableModel:
+* https://apt-browse.org/browse/debian/wheezy/main/amd64/libqt4-dev/4:4.8.2+dfsg-11/file/usr/include/qt4/QtSql/qsqltablemodel.h
+* http://cep.xray.aps.anl.gov/software/qt4-x11-4.8.6-browser/d0/dab/qsqltablemodel_8cpp_source.html
