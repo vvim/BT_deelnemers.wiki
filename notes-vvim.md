@@ -40,3 +40,28 @@ see https://github.com/vvim/BT_deelnemers/issues/1 and [[BTListView]]
     model_deelnemers->setHeaderData(model_deelnemers->fieldIndex("rating"), Qt::Horizontal, tr("Rating"));
     **/
      //  
+
+##before changing deelnemer
+
+See [commit](https://github.com/vvim/BT_deelnemers/commit/24793c25b5546728c0a18ca13060d670b62b4148): we would like to keep track of whether a user changed some data on a `deelnemer` before switching to the information of another `deelnemer`.
+
+If the user did not change anything: okay, switch to different `deelnemer`. But if the user changed some information: first show a QMessageBox "Save changes first?".
+
+I tried this by keeping a Boolean `deelnemer_information_changed` and use a SLOT() that gets called anytime a QComboBox changes its index or a QListView gets clicked (or QLineEdit's text gets changed, but did not implement that yet). The SLOT() sets the Boolean to `true`. Whenever the user clicks on SAVE, it sets the Boolean to `false`.
+
+So when the user wants to show data from a different `deelnemer`, we test the Boolean.
+
+###What goes wrong?
+
+Just by loading information from a user in the different widgets, the code already automagically calls the SLOT() and thus sets the Boolean to `true`.
+
+Maybe read http://stackoverflow.com/questions/25575540/whats-the-best-way-to-have-qtableview-and-database-in-sync-after-inserting-the ?
+
+Or find out if we can reset the Boolean to `false` once all the data is loaded. Now the SLOT() will work correctly.
+
+###QListView
+Second problem: for QListView (BTListView) we should write a new signal to see if an item gets checked/unchecked by the user. The existing slot "clicked" gets activated, even if the user simply clicks on the ListView, they don't even have to change any information. So better to write a new SIGNAL called "informationChecked/unchecked".
+
+This should be easy, just send the SIGNAL every time `m_selectedItemsList` changes.
+
+
