@@ -8,6 +8,7 @@ go to https://console.developers.google.com/apis/ and create an API key. Enable 
 * Google Maps JavaScript API
 * Google Places API Web Service
 
+## TODO:
 _[TODO:] add this information to `README.md`_
 
 # Put all lattitudes and longitudes in database
