@@ -17,7 +17,7 @@ See [routetool project](https://github.com/vvim/routetool/) and the `lat-lng-b` 
 
 ## TODO:
 
-* Misschien eigen constructie maken om adres bij te houden? een STRUCT (zie smarkers.h) ?
+* in `Buurtijd_deelnemers::on_pushButton_showMaps_clicked()` :  IF lat/lng are valid? what if they are NULL? QPushButton should not been enabled
 
 
 When you look up a `deelnemer` in Google Maps, a button will be added: "toon alle leden".
