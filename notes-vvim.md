@@ -15,9 +15,15 @@ volgende grote stap: maak een widget voor de verschillende aanvragen die binnenk
 * bereken lat en lng van elke deelnemer
 * maak extra tabel `t_categorie`, en een `t_deelnemer_aanbod` met kolommen deelnemer_id en categorie_id 
 
+
+### Showing `deelnemer` on a map
+
+see [[Google Maps]]
+
+
 ### QListView
 
-see https://github.com/vvim/BT_deelnemers/issues/1 and [[BTListView]]
+see https://github.com/vvim/BT_deelnemers/issues/1 and [[BTListView]] --> solved
 
 
 ### on QComboBox:
