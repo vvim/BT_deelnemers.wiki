@@ -17,6 +17,9 @@ See [routetool project](https://github.com/vvim/routetool/) and the `lat-lng-b` 
 
 ## TODO:
 
+* Misschien eigen constructie maken om adres bij te houden? een STRUCT (zie smarkers.h) ?
+
+
 When you look up a `deelnemer` in Google Maps, a button will be added: "toon alle leden".
 
 So from all member, LAT and LNG should be known. Not so important for non-members. But still, we could distinguish them with different colors (are add the information in the speech bubble when you click on a marker)
