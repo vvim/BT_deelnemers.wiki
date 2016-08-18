@@ -1,15 +1,3 @@
-# Needed for using Google Maps in Qt
-
-go to https://console.developers.google.com/apis/ and create an API key. Enable the following APIs:
-* Google Maps Directions API
-* Google Maps Distance Matrix API
-* Google Maps Elevation API
-* Google Maps Geocoding API
-* Google Maps JavaScript API
-* Google Places API Web Service
-
-## TODO:
-_[TODO:] add this information to `README.md`_
 
 # Put all lattitudes and longitudes in database
 
