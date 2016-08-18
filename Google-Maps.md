@@ -17,6 +17,13 @@ See [routetool project](https://github.com/vvim/routetool/) and the `lat-lng-b` 
 
 ## TODO:
 
+When you look up a `deelnemer` in Google Maps, a button will be added: "toon alle leden".
+
+So from all member, LAT and LNG should be known. Not so important for non-members. But still, we could distinguish them with different colors (are add the information in the speech bubble when you click on a marker)
+
 We should add this in our BT_-code as well:
 * When we click "show all members", we should run the function `void Form::on_pushButton_latlng_clicked()` as in the lat-lng-b branch
 * but only for members? `SELECT * FROM t_deelnemers WHERE (lat is NULL or lng is NULL) AND lid = true LIMIT 15;`
+
+
+
