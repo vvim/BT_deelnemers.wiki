@@ -1,5 +1,4 @@
-
-# Put all lattitudes and longitudes in database
+# Put all latitudes and longitudes in database
 
 See [routetool project](https://github.com/vvim/routetool/) and the `lat-lng-b` [branch](https://github.com/vvim/routetool/tree/lat-lng-b).
 
@@ -18,3 +17,8 @@ We should add this in our BT_-code as well:
 
 
 
+# tooltips for Markers
+
+don't use `title`, see https://developers.google.com/maps/documentation/javascript/examples/infowindow-simple
+
+(can several infowindows open at the same time?)
